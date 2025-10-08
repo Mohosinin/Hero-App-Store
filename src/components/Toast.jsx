@@ -12,7 +12,7 @@ export default function Toast({ message, type = 'success', onClose }) {
 
   return (
     <div className="fixed top-20 right-4 z-50 animate-slide-in-right">
-      <div className={`flex items-center space-x-3 px-4 py-3 rounded-lg shadow-lg ${type === 'success' ? 'bg-green-500' : 'bg-red-500'
+      <div className={`flex items-center space-x-3 px-5 py-4 rounded-lg shadow-lg ${type === 'success' ? 'bg-green-600' : 'bg-red-500'
         } text-white`}>
         {type === 'success' ? (
           <CheckCircle className="w-5 h-5" />
